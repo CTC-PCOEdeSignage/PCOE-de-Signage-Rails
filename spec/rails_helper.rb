@@ -48,7 +48,8 @@ Capybara.register_driver :headless_chrome do |app|
     opts.args << "--no-sandbox"
     opts.args << "--disable-dev-shm-usage"
   end
-  Capybara::Selenium::Driver.new(app, browser: :chrome, options: browser_options)
+  Capybara::Selenium::Driver.new(app, browser: :chrome, options: browser_options,
+    clear_local_storage: true, clear_session_storage: true)
 end
 
 RSpec.configure do |config|
