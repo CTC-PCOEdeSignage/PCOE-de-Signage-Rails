@@ -7,6 +7,17 @@ GIT
       ice_cube (>= 0.11)
       rails (>= 6.1)
 
+GIT
+  remote: https://github.com/rickychilcott/solid_errors.git
+  revision: 5a7a829df397ae5fb488fd4d8f9f01ef03fb4a7f
+  specs:
+    solid_errors (0.7.0)
+      actionpack (>= 7.0)
+      actionview (>= 7.0)
+      activerecord (>= 7.0)
+      activesupport (>= 7.0)
+      railties (>= 7.0)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -512,6 +523,7 @@ DEPENDENCIES
   rspec_junit_formatter
   selenium-webdriver (~> 4.25)
   shoulda-matchers
+  solid_errors!
   sqlite3
   stimulus-rails
   turbo-rails

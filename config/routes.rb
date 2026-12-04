@@ -14,5 +14,9 @@ Rails.application.routes.draw do
   devise_for :admin_users, ActiveAdmin::Devise.config
   ActiveAdmin.routes(self)
 
+  authenticate :admin_user do
+    mount SolidErrors::Engine, at: "/solid_errors"
+  end
+
   root to: redirect("/rooms")
 end

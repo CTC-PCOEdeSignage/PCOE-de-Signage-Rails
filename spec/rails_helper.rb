@@ -67,6 +67,7 @@ RSpec.configure do |config|
   config.include(ActiveSupport::Testing::TimeHelpers)
   config.include(Devise::Test::ControllerHelpers, type: :controller)
   config.include(Devise::Test::IntegrationHelpers, type: :system)
+  config.include(Devise::Test::IntegrationHelpers, type: :request)
   config.include(ActionView::RecordIdentifier, type: :system)
   config.include(ActionView::Helpers::JavaScriptHelper, type: :system)
 

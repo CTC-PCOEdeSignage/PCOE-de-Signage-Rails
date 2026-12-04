@@ -32,6 +32,9 @@ module PcoeDeSignageRails
 
     config.time_zone = "Eastern Time (US & Canada)"
 
+    # ponytail: every env, not just production — the errors DB is separate everywhere.
+    config.solid_errors.connects_to = {database: {writing: :errors}}
+
     config.to_prepare do
       ActiveStorage::Attachment.include(RansackedAttributes)
     end
